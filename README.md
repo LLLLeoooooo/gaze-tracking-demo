@@ -30,8 +30,8 @@
 ### 2. 克隆项目
 
 ```bash
-git clone <repository-url>
-cd gaze track
+git clone https://github.com/LLLLeoooooo/gaze-tracking-demo.git
+cd gaze-tracking-demo
 ```
 
 ### 3. 运行服务器
@@ -72,7 +72,7 @@ http://localhost:3000
 ## 项目结构
 
 ```
-gaze track/
+gaze-tracking-demo/
 ├── index.html          # 主应用文件
 ├── mediapipe/          # MediaPipe Face Mesh 依赖
 │   └── face_mesh/      # Face Mesh 模型文件
